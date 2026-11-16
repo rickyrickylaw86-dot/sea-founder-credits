@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-09",
+ "updated": "2026-11-16",
  "countries": [
   "MY",
   "SG",
@@ -21,7 +21,7 @@
    "needs_vc": false,
    "apply_url": "https://aws.amazon.com/startups/credits",
    "source_url": "https://aws.amazon.com/aws-startups/learn/applying-for-aws-activate-credits-a-step-by-step-guide/",
-   "date_checked": "2026-11-09",
+   "date_checked": "2026-11-16",
    "verified": true,
    "featured": false,
    "status": "open"
@@ -38,7 +38,7 @@
    "needs_vc": true,
    "apply_url": "https://aws.amazon.com/startups/credits",
    "source_url": "https://aws.amazon.com/aws-startups/learn/applying-for-aws-activate-credits-a-step-by-step-guide/",
-   "date_checked": "2026-11-09",
+   "date_checked": "2026-11-16",
    "verified": true,
    "featured": false,
    "status": "open"
@@ -55,7 +55,7 @@
    "needs_vc": true,
    "apply_url": "https://startup.google.com/cloud/",
    "source_url": "https://startup.google.com/cloud/",
-   "date_checked": "2026-11-09",
+   "date_checked": "2026-11-16",
    "verified": true,
    "featured": false,
    "status": "open"
@@ -72,7 +72,7 @@
    "needs_vc": true,
    "apply_url": "https://cloud.google.com/startup/ai",
    "source_url": "https://cloud.google.com/startup/ai",
-   "date_checked": "2026-11-09",
+   "date_checked": "2026-11-16",
    "verified": true,
    "featured": false,
    "status": "open"
@@ -81,15 +81,15 @@
    "name": "Microsoft for Startups",
    "provider": "Microsoft",
    "category": "Cloud",
-   "value": "US$200 immediately; US$5,000 after business verification; up to US$150,000 via usage milestones",
+   "value": "Up to US$200 immediately; up to US$150,000 unlocked over time",
    "countries": [
     "Global"
    ],
-   "eligibility": "Registered legal entity for US$5k; higher tiers need 5/7/10+ Azure workloads for 60 days (US$150k also ~US$3k/month usage). No VC needed.",
+   "eligibility": "Credits beyond the first US$200 unlock based on verified progress, service adoption and sustained Azure usage (page updated 22 Oct 2026; the old US$5,000 business-verification tier is no longer listed). No VC needed.",
    "needs_vc": false,
    "apply_url": "https://www.microsoft.com/en-us/startups",
-   "source_url": "https://learn.microsoft.com/en-us/startups/microsoft-for-startups/getting-started-mfs",
-   "date_checked": "2026-11-04",
+   "source_url": "https://learn.microsoft.com/en-us/startups/standard-benefits/getting-started-microsoft-for-startups",
+   "date_checked": "2026-11-16",
    "verified": true,
    "featured": false,
    "status": "open"
@@ -106,7 +106,7 @@
    "needs_vc": false,
    "apply_url": "https://www.cloudflare.com/startups/",
    "source_url": "https://www.cloudflare.com/startups/",
-   "date_checked": "2026-11-09",
+   "date_checked": "2026-11-16",
    "verified": true,
    "featured": false,
    "status": "open"
@@ -123,7 +123,7 @@
    "needs_vc": true,
    "apply_url": "https://www.cloudflare.com/startups/",
    "source_url": "https://www.cloudflare.com/startups/",
-   "date_checked": "2026-11-09",
+   "date_checked": "2026-11-16",
    "verified": true,
    "featured": false,
    "status": "open"
@@ -140,7 +140,7 @@
    "needs_vc": false,
    "apply_url": "https://www.oracle.com/se/artificial-intelligence/startup-growth-engine/",
    "source_url": "https://www.oracle.com/europe/artificial-intelligence/startup-growth-engine/terms/",
-   "date_checked": "2026-11-04",
+   "date_checked": "2026-11-16",
    "verified": true,
    "featured": false,
    "status": "open"
@@ -153,14 +153,14 @@
    "countries": [
     "Global"
    ],
-   "eligibility": "AI-native startups prioritised; raised US$10M or less; company website + company email; service businesses/agencies not eligible.",
+   "eligibility": "Applications temporarily paused; DigitalOcean says an updated program launches in early 2027. Existing participants keep active benefits. Previously: AI-native startups prioritised, raised US$10M or less, service businesses/agencies not eligible.",
    "needs_vc": false,
    "apply_url": "https://www.digitalocean.com/startups",
    "source_url": "https://www.digitalocean.com/startups",
-   "date_checked": "2026-11-09",
+   "date_checked": "2026-11-16",
    "verified": true,
    "featured": false,
-   "status": "open"
+   "status": "closed (next round TBA)"
   },
   {
    "name": "Alibaba Cloud AI Catalyst Program",
@@ -174,7 +174,7 @@
    "needs_vc": false,
    "apply_url": "https://www.alibabacloud.com/en/startup/ai",
    "source_url": "https://www.alibabacloud.com/en/startup/ai",
-   "date_checked": "2026-11-04",
+   "date_checked": "2026-11-16",
    "verified": true,
    "featured": false,
    "status": "open"
@@ -191,7 +191,7 @@
    "needs_vc": false,
    "apply_url": "https://www.huaweicloud.com/intl/en-us/startup/",
    "source_url": "https://www.huaweicloud.com/intl/en-us/startup/",
-   "date_checked": "2026-11-04",
+   "date_checked": "2026-11-16",
    "verified": true,
    "featured": false,
    "status": "open"
@@ -225,7 +225,7 @@
    "needs_vc": false,
    "apply_url": "https://www.mongodb.com/solutions/startups",
    "source_url": "https://www.mongodb.com/solutions/startups",
-   "date_checked": "2026-11-09",
+   "date_checked": "2026-11-16",
    "verified": true,
    "featured": false,
    "status": "open"
@@ -242,7 +242,7 @@
    "needs_vc": true,
    "apply_url": "https://vercel.com/startups",
    "source_url": "https://vercel.com/startups",
-   "date_checked": "2026-11-09",
+   "date_checked": "2026-11-16",
    "verified": true,
    "featured": false,
    "status": "open"
@@ -259,7 +259,7 @@
    "needs_vc": false,
    "apply_url": "https://www.nvidia.com/en-us/startups/",
    "source_url": "https://www.nvidia.com/en-us/startups/",
-   "date_checked": "2026-11-04",
+   "date_checked": "2026-11-16",
    "verified": true,
    "featured": false,
    "status": "open"
@@ -276,7 +276,7 @@
    "needs_vc": false,
    "apply_url": "https://elevenlabs.io/startup-grants",
    "source_url": "https://elevenlabs.io/startup-grants",
-   "date_checked": "2026-11-04",
+   "date_checked": "2026-11-16",
    "verified": true,
    "featured": false,
    "status": "open"
@@ -293,7 +293,7 @@
    "needs_vc": true,
    "apply_url": "https://claude.com/programs/startups",
    "source_url": "https://claude.com/programs/startups",
-   "date_checked": "2026-11-09",
+   "date_checked": "2026-11-16",
    "verified": true,
    "featured": false,
    "status": "closed (next round TBA)"
@@ -310,7 +310,7 @@
    "needs_vc": true,
    "apply_url": "https://openai.com/business/why-openai/startups/",
    "source_url": "https://openai.com/business/why-openai/startups/",
-   "date_checked": "2026-11-04",
+   "date_checked": "2026-11-16",
    "verified": true,
    "featured": false,
    "status": "open"
@@ -326,8 +326,8 @@
    "eligibility": "Startup credits usable on Microsoft Foundry models.",
    "needs_vc": false,
    "apply_url": "https://www.microsoft.com/en-us/startups",
-   "source_url": "https://learn.microsoft.com/en-us/startups/microsoft-for-startups/getting-started-mfs",
-   "date_checked": "2026-11-04",
+   "source_url": "https://learn.microsoft.com/en-us/startups/standard-benefits/getting-started-microsoft-for-startups",
+   "date_checked": "2026-11-16",
    "verified": true,
    "featured": false,
    "status": "open"
@@ -344,7 +344,7 @@
    "needs_vc": false,
    "apply_url": "https://aws.amazon.com/startups/credits",
    "source_url": "https://aws.amazon.com/startups/",
-   "date_checked": "2026-11-04",
+   "date_checked": "2026-11-16",
    "verified": true,
    "featured": false,
    "status": "open"
@@ -361,7 +361,7 @@
    "needs_vc": false,
    "apply_url": "https://deepgram.com/startup-program",
    "source_url": "https://deepgram.com/startup-program",
-   "date_checked": "2026-11-09",
+   "date_checked": "2026-11-16",
    "verified": true,
    "featured": false,
    "status": "open"
@@ -378,7 +378,7 @@
    "needs_vc": false,
    "apply_url": "https://www.assemblyai.com/contact/startup-program",
    "source_url": "https://www.assemblyai.com/contact/startup-program",
-   "date_checked": "2026-11-04",
+   "date_checked": "2026-11-16",
    "verified": true,
    "featured": false,
    "status": "open"
@@ -395,7 +395,7 @@
    "needs_vc": false,
    "apply_url": "https://www.pinecone.io/startup-program/",
    "source_url": "https://www.pinecone.io/startup-program/",
-   "date_checked": "2026-11-04",
+   "date_checked": "2026-11-16",
    "verified": true,
    "featured": false,
    "status": "open"
@@ -412,7 +412,7 @@
    "needs_vc": false,
    "apply_url": "https://www.together.ai/startup-accelerator",
    "source_url": "https://www.together.ai/startup-accelerator",
-   "date_checked": "2026-11-09",
+   "date_checked": "2026-11-16",
    "verified": true,
    "featured": false,
    "status": "open"
@@ -429,7 +429,7 @@
    "needs_vc": false,
    "apply_url": "https://stripe.com/atlas",
    "source_url": "https://stripe.com/en-my/atlas",
-   "date_checked": "2026-11-04",
+   "date_checked": "2026-11-16",
    "verified": true,
    "featured": false,
    "status": "open"
@@ -446,7 +446,7 @@
    "needs_vc": false,
    "apply_url": "https://www.notion.com/startups",
    "source_url": "https://www.notion.com/startups",
-   "date_checked": "2026-11-09",
+   "date_checked": "2026-11-16",
    "verified": true,
    "featured": false,
    "status": "open"
@@ -463,7 +463,7 @@
    "needs_vc": true,
    "apply_url": "https://www.hubspot.com/startups",
    "source_url": "https://www.hubspot.com/startups",
-   "date_checked": "2026-11-04",
+   "date_checked": "2026-11-16",
    "verified": true,
    "featured": false,
    "status": "open"
@@ -480,7 +480,7 @@
    "needs_vc": false,
    "apply_url": "https://www.intercom.com/early-stage",
    "source_url": "https://www.intercom.com/early-stage",
-   "date_checked": "2026-11-04",
+   "date_checked": "2026-11-16",
    "verified": true,
    "featured": false,
    "status": "open"
@@ -495,9 +495,9 @@
    ],
    "eligibility": "'Qualified startups' (criteria not stated on page).",
    "needs_vc": true,
-   "apply_url": "https://www.zendesk.com/startups/",
-   "source_url": "https://www.zendesk.com/startups/",
-   "date_checked": "2026-11-04",
+   "apply_url": "https://www.zendesk.com/business/startups/",
+   "source_url": "https://www.zendesk.com/business/startups/",
+   "date_checked": "2026-11-16",
    "verified": true,
    "featured": false,
    "status": "open"
@@ -514,7 +514,7 @@
    "needs_vc": true,
    "apply_url": "https://www.atlassian.com/software/startups",
    "source_url": "https://www.atlassian.com/software/startups",
-   "date_checked": "2026-11-09",
+   "date_checked": "2026-11-16",
    "verified": true,
    "featured": false,
    "status": "open"
@@ -531,7 +531,7 @@
    "needs_vc": true,
    "apply_url": "https://miro.com/startups/",
    "source_url": "https://miro.com/startups/",
-   "date_checked": "2026-11-04",
+   "date_checked": "2026-11-16",
    "verified": true,
    "featured": false,
    "status": "open"
@@ -548,7 +548,7 @@
    "needs_vc": true,
    "apply_url": "https://linear.app/startups",
    "source_url": "https://linear.app/startups",
-   "date_checked": "2026-11-04",
+   "date_checked": "2026-11-16",
    "verified": true,
    "featured": false,
    "status": "open"
@@ -565,7 +565,7 @@
    "needs_vc": false,
    "apply_url": "https://posthog.com/startups",
    "source_url": "https://posthog.com/startups",
-   "date_checked": "2026-11-09",
+   "date_checked": "2026-11-16",
    "verified": true,
    "featured": false,
    "status": "open"
@@ -582,7 +582,7 @@
    "needs_vc": false,
    "apply_url": "https://mixpanel.com/startups",
    "source_url": "https://mixpanel.com/startups",
-   "date_checked": "2026-11-04",
+   "date_checked": "2026-11-16",
    "verified": true,
    "featured": false,
    "status": "open"
@@ -599,7 +599,7 @@
    "needs_vc": true,
    "apply_url": "https://github.com/enterprise/startups",
    "source_url": "https://github.com/enterprise/startups",
-   "date_checked": "2026-11-09",
+   "date_checked": "2026-11-16",
    "verified": true,
    "featured": false,
    "status": "open"
@@ -616,7 +616,7 @@
    "needs_vc": false,
    "apply_url": "https://www.jetbrains.com/startups/",
    "source_url": "https://www.jetbrains.com/startups/",
-   "date_checked": "2026-11-04",
+   "date_checked": "2026-11-16",
    "verified": true,
    "featured": false,
    "status": "open"
@@ -633,7 +633,7 @@
    "needs_vc": true,
    "apply_url": "https://startup.google.com/cloud/",
    "source_url": "https://startup.google.com/cloud/",
-   "date_checked": "2026-11-04",
+   "date_checked": "2026-11-16",
    "verified": true,
    "featured": false,
    "status": "open"
@@ -650,7 +650,7 @@
    "needs_vc": false,
    "apply_url": "https://www.cradle.com.my/cip-spark/",
    "source_url": "https://www.cradle.com.my/cip-spark/",
-   "date_checked": "2026-11-09",
+   "date_checked": "2026-11-16",
    "verified": true,
    "featured": false,
    "status": "rolling"
@@ -667,7 +667,7 @@
    "needs_vc": false,
    "apply_url": "https://www.cradle.com.my/cip-sprint/",
    "source_url": "https://www.cradle.com.my/cip-sprint/",
-   "date_checked": "2026-11-04",
+   "date_checked": "2026-11-16",
    "verified": true,
    "featured": false,
    "status": "rolling"
@@ -682,9 +682,9 @@
    ],
    "eligibility": "Malaysian animation/games companies, operating 1+ yr, MD or MSC status. DCG 2026 applications closed 30 Sep 2026; MDEC will announce a reopening.",
    "needs_vc": false,
-   "apply_url": "http://www.mdec.my/grants/dcg",
-   "source_url": "http://www.mdec.my/grants/dcg",
-   "date_checked": "2026-11-09",
+   "apply_url": "https://www.mdec.my/grants/dcg",
+   "source_url": "https://www.mdec.my/grants/dcg",
+   "date_checked": "2026-11-16",
    "verified": true,
    "featured": false,
    "status": "closed (next round TBA)"
@@ -718,7 +718,7 @@
    "needs_vc": false,
    "apply_url": "https://www.mdec.my/malaysiadigital",
    "source_url": "https://www.mdec.my/static/pdf/malaysiadigital/Malaysia-Digital-MD-Status-Guidelines_Effective-28-August-2025.pdf",
-   "date_checked": "2026-11-04",
+   "date_checked": "2026-11-16",
    "verified": true,
    "featured": false,
    "status": "open"
@@ -735,7 +735,7 @@
    "needs_vc": false,
    "apply_url": "https://mranti.my/",
    "source_url": "https://mranti.my/",
-   "date_checked": "2026-11-04",
+   "date_checked": "2026-11-16",
    "verified": true,
    "featured": false,
    "status": "open"
@@ -752,7 +752,7 @@
    "needs_vc": false,
    "apply_url": "https://www.mystartup.gov.my/",
    "source_url": "https://www.mystartup.gov.my/",
-   "date_checked": "2026-11-04",
+   "date_checked": "2026-11-16",
    "verified": true,
    "featured": false,
    "status": "open"
@@ -769,7 +769,7 @@
    "needs_vc": false,
    "apply_url": "https://www.startupsg.gov.sg/programmes/4894/startup-sg-founder",
    "source_url": "https://iie.smu.edu.sg/startup-sg-founder-grant",
-   "date_checked": "2026-11-04",
+   "date_checked": "2026-11-16",
    "verified": true,
    "featured": false,
    "status": "rolling"
@@ -803,7 +803,7 @@
    "needs_vc": true,
    "apply_url": "https://www.startupsg.gov.sg/programmes/4895/startup-sg-equity",
    "source_url": "https://www.seedscapital.sg/about-us/our-co-investment-model/",
-   "date_checked": "2026-11-04",
+   "date_checked": "2026-11-16",
    "verified": true,
    "featured": false,
    "status": "open"
@@ -820,7 +820,7 @@
    "needs_vc": false,
    "apply_url": "https://www.enterprisesg.gov.sg/psg",
    "source_url": "https://www.enterprisesg.gov.sg/psg",
-   "date_checked": "2026-11-09",
+   "date_checked": "2026-11-16",
    "verified": true,
    "featured": false,
    "status": "closed (next round TBA)"
@@ -837,7 +837,7 @@
    "needs_vc": false,
    "apply_url": "https://www.nia.or.th/QAGrant",
    "source_url": "https://www.nia.or.th/QAGrant",
-   "date_checked": "2026-11-09",
+   "date_checked": "2026-11-16",
    "verified": true,
    "featured": false,
    "status": "rolling"
@@ -850,11 +850,11 @@
    "countries": [
     "PH"
    ],
-   "eligibility": "Philippine tech startups; 2026 call ran 3-31 July 2026, next call TBA.",
+   "eligibility": "Philippine tech startups registered with DTI/SEC for 1-7 years with a prototype or proof of concept. 2026 call ran 3-31 July 2026; no 2027 call announced yet.",
    "needs_vc": false,
    "apply_url": "https://pcieerd.dost.gov.ph/work-with-us/2026-call-for-proposal-for-the-pcieerd-startup-grant-fund-program/",
    "source_url": "https://pcieerd.dost.gov.ph/work-with-us/2026-call-for-proposal-for-the-pcieerd-startup-grant-fund-program/",
-   "date_checked": "2026-11-04",
+   "date_checked": "2026-11-16",
    "verified": true,
    "featured": false,
    "status": "closed (next round TBA)"
@@ -871,7 +871,7 @@
    "needs_vc": false,
    "apply_url": "https://technode.global/2026/06/01/lotte-ventures-vietnam-launches-80000-open-innovation-program-to-connect-startups-with-corporate-ecosystem/",
    "source_url": "https://technode.global/2026/06/01/lotte-ventures-vietnam-launches-80000-open-innovation-program-to-connect-startups-with-corporate-ecosystem/",
-   "date_checked": "2026-11-04",
+   "date_checked": "2026-11-16",
    "verified": true,
    "featured": false,
    "status": "closed (next round TBA)"
@@ -888,7 +888,7 @@
    "needs_vc": false,
    "apply_url": "https://ditpui.ugm.ac.id/info-hibah/hibah-prime-step/start-up-grant/",
    "source_url": "https://ditpui.ugm.ac.id/info-hibah/hibah-prime-step/start-up-grant/",
-   "date_checked": "2026-11-04",
+   "date_checked": "2026-11-16",
    "verified": true,
    "featured": false,
    "status": "closed (next round TBA)"
@@ -910,7 +910,7 @@
    "needs_vc": false,
    "apply_url": "https://startup.google.com/programs/accelerator/southeast-asia/",
    "source_url": "https://startup.google.com/programs/accelerator/southeast-asia/",
-   "date_checked": "2026-11-09",
+   "date_checked": "2026-11-16",
    "verified": true,
    "featured": false,
    "status": "closed (next round TBA)"
@@ -936,7 +936,7 @@
    "name": "Antler Singapore (SEA)",
    "provider": "Antler",
    "category": "Accelerator",
-   "value": "US$150,000 for ~10% (US$100k SAFE + US$50k uncapped MFN SAFE), up to US$400,000 incl. matching",
+   "value": "US$150,000 for 10% (US$100k for 10% equity after the residency + US$50k uncapped MFN SAFE), up to US$400,000 incl. next-round matching",
    "countries": [
     "MY",
     "SG",
@@ -949,7 +949,7 @@
    "needs_vc": true,
    "apply_url": "https://www.antler.co/location/singapore",
    "source_url": "https://www.antler.co/location/singapore",
-   "date_checked": "2026-11-09",
+   "date_checked": "2026-11-16",
    "verified": true,
    "featured": false,
    "status": "rolling"
@@ -971,7 +971,7 @@
    "needs_vc": true,
    "apply_url": "https://www.iterative.vc/",
    "source_url": "https://www.iterative.vc/",
-   "date_checked": "2026-11-04",
+   "date_checked": "2026-11-16",
    "verified": true,
    "featured": false,
    "status": "open"
@@ -1006,11 +1006,11 @@
    "countries": [
     "Global"
    ],
-   "eligibility": "Open to SEA founders; equity + SAFE.",
+   "eligibility": "Open to SEA founders; equity + SAFE. Winter 2027 on-time deadline passed (2 Nov); late applications still accepted, and you can apply early for Spring/Summer/Fall.",
    "needs_vc": true,
    "apply_url": "https://www.ycombinator.com/apply",
    "source_url": "https://www.ycombinator.com/deal",
-   "date_checked": "2026-11-04",
+   "date_checked": "2026-11-16",
    "verified": true,
    "featured": false,
    "status": "open"
@@ -1029,7 +1029,7 @@
    "verified": true,
    "status": "rolling",
    "needs_vc": false,
-   "date_checked": "2026-11-09",
+   "date_checked": "2026-11-16",
    "featured": false
   },
   {
@@ -1047,42 +1047,114 @@
    "verified": true,
    "status": "open",
    "needs_vc": false,
-   "date_checked": "2026-11-09",
+   "date_checked": "2026-11-16",
    "featured": false
   },
   {
    "name": "TED Youth Startup: POC (Thailand)",
    "provider": "Thailand government (TED Fund)",
    "category": "Grant",
-   "value": "Up to THB 1,500,000 partial matching grant",
+   "value": "Up to THB 1,500,000, max 90% of project cost (IDEA track: THB 150,000 at 100%)",
    "countries": [
     "TH"
    ],
-   "eligibility": "For students and young founders at proof-of-concept/prototype stage. Closes 30 Nov 2026. Details from secondary listing (CapEasy, checked 4 Nov 2026); not yet read on the official page.",
-   "apply_url": "https://capeasy.co/th/funding/ted-youth-startup-poc-incubator-incentive-program/",
-   "source_url": "https://capeasy.co/th/funding/ted-youth-startup-poc-incubator-incentive-program/",
-   "verified": false,
+   "eligibility": "Thai company (51%+ Thai-owned) with a shareholder who is a student or graduated within 5 years holding 30%+ and signing authority; must apply through a TED Fellow incubator. TED Youth Startup 2027 round 1 is open; many Fellow intake deadlines were in Oct 2026 and a Thai Startup Association listing gives the fund window as 16-30 Nov 2026 (not confirmed on the TED Fund site). Check with a TED Fellow first.",
+   "apply_url": "https://swpark.or.th/ted-youth-startup",
+   "source_url": "https://swpark.or.th/ted-youth-startup",
+   "verified": true,
    "status": "open",
    "needs_vc": false,
-   "date_checked": "2026-11-09",
+   "date_checked": "2026-11-16",
    "featured": false
   },
   {
    "name": "HCMC Creative Startup Project Support 2026 (Digital Technology)",
-   "provider": "Ho Chi Minh City government",
+   "provider": "HCMC Science, Technology & Innovation Development Fund",
    "category": "Grant",
-   "value": "Up to 50% of each cost item: up to VND 100m (training), 150m (R&D/pilot), 50m (consulting), 400m (technology) per project",
+   "value": "50% of each cost item, capped per project at VND 100m (training), 100m (high-quality talent), 150m (R&D/pilot), 50m (startup consulting), 400m (technology purchase)",
    "countries": [
     "VN"
    ],
-   "eligibility": "Early-stage digital technology startups in Ho Chi Minh City. Closes 30 Nov 2026. Details from secondary listing (CapEasy, checked 4 Nov 2026); not yet read on the official page.",
-   "apply_url": "https://capeasy.co/vn/funding/support-for-creative-startup-projects-in-the-digital-technology-industry-2026/",
-   "source_url": "https://capeasy.co/vn/funding/support-for-creative-startup-projects-in-the-digital-technology-industry-2026/",
-   "verified": false,
+   "eligibility": "Companies with an innovative startup project built on digital technology, carried out in Ho Chi Minh City (Resolution 23/2026/NQ-HĐND). Not for projects already supported under Resolution 20/2023. Deadline 17:00, 30 Nov 2026.",
+   "apply_url": "https://hcmfosti.vn/thong-bao/04-chuong-trinh-ho-tro-khoi-nghiep-sang-tao-va-nang-cao-nang-luc-khoa-hoc-cong-nghe-nam-2026",
+   "source_url": "https://hcmfosti.vn/thong-bao/04-chuong-trinh-ho-tro-khoi-nghiep-sang-tao-va-nang-cao-nang-luc-khoa-hoc-cong-nghe-nam-2026",
+   "verified": true,
    "status": "open",
    "needs_vc": false,
-   "date_checked": "2026-11-09",
+   "date_checked": "2026-11-16",
    "featured": false
+  },
+  {
+   "needs_vc": false,
+   "date_checked": "2026-11-16",
+   "verified": true,
+   "featured": false,
+   "status": "rolling",
+   "name": "Malaysia Digital Catalyst Grant (MDCG)",
+   "provider": "MDEC",
+   "category": "Grant",
+   "value": "Up to 50% of project cost, capped at RM1,000,000 (majority foreign-owned: up to 30%, same cap); projects up to 1 year",
+   "countries": [
+    "MY"
+   ],
+   "eligibility": "Malaysian-incorporated company in Malaysia Digital promoted sectors; local-owned needs 51%+ Malaysian equity and RM50,000+ paid-up capital (foreign-owned RM500,000+). For co-creating a solution with an end-user partner. Open year-round subject to funds.",
+   "apply_url": "https://www.mdec.my/grants/mdcg",
+   "source_url": "https://www.mdec.my/grants/mdcg"
+  },
+  {
+   "needs_vc": false,
+   "date_checked": "2026-11-16",
+   "verified": true,
+   "featured": false,
+   "status": "rolling",
+   "name": "Zoom AI Launchpad",
+   "provider": "Zoom",
+   "category": "AI",
+   "value": "Up to US$150,000 in Zoom AI Services credits, usable for up to 12 months (3 tiers by stage)",
+   "countries": [
+    "Global"
+   ],
+   "eligibility": "Startups whose software product has speech, language or conversational AI at its core. Launched 10 Nov 2026; rolling review, limited places. Country limits not stated.",
+   "apply_url": "https://zoom.ai/ai-launchpad",
+   "source_url": "https://news.zoom.com/zoom-ai-launchpad/"
+  },
+  {
+   "needs_vc": false,
+   "date_checked": "2026-11-16",
+   "verified": true,
+   "featured": false,
+   "status": "open",
+   "name": "GSMA Innovation Fund for AI-Enabled Financial Health",
+   "provider": "GSMA",
+   "category": "Grant",
+   "value": "GBP 100,000 to 250,000 grant; applicant must match at least 25% of the amount requested",
+   "countries": [
+    "MY",
+    "ID",
+    "TH",
+    "VN",
+    "PH"
+   ],
+   "eligibility": "AI solutions that improve financial health of low-income and vulnerable people in eligible countries (incl. MY, ID, TH, VN, PH, KH, LA). Needs recent audited financials (typically 9-12 months of history). Closes 17 Dec 2026, 23:59 UTC.",
+   "apply_url": "https://www.gsma.com/solutions-and-impact/connectivity-for-good/mobile-for-development/gsma-innovation-fund/the-gsma-innovation-fund-for-ai-enabled-financial-health/",
+   "source_url": "https://www.gsma.com/solutions-and-impact/connectivity-for-good/mobile-for-development/gsma-innovation-fund/the-gsma-innovation-fund-for-ai-enabled-financial-health-faqs/"
+  },
+  {
+   "needs_vc": false,
+   "date_checked": "2026-11-16",
+   "verified": true,
+   "featured": false,
+   "status": "open",
+   "name": "HCMC Startup Incubation Cost Support 2026",
+   "provider": "HCMC Science, Technology & Innovation Development Fund",
+   "category": "Grant",
+   "value": "Non-refundable: VND 50m (idea stage, up to 6 months), VND 100m (validation, up to 12 months), VND 500m (acceleration, up to 12 months) per project",
+   "countries": [
+    "VN"
+   ],
+   "eligibility": "Individuals, teams or companies with an innovative startup project in priority sectors (digital tech, fintech, logistics, health/edtech, agritech, greentech, tourism and more), under Resolution 64/2026/NQ-HĐND. Apply through a recognised incubator in Ho Chi Minh City, which submits to the Fund. Deadline 17:00, 22 Jan 2027.",
+   "apply_url": "https://hcmfosti.vn/thong-bao/04-chuong-trinh-ho-tro-khoi-nghiep-sang-tao-va-nang-cao-nang-luc-khoa-hoc-cong-nghe-nam-2026",
+   "source_url": "https://hcmfosti.vn/thong-bao/04-chuong-trinh-ho-tro-khoi-nghiep-sang-tao-va-nang-cao-nang-luc-khoa-hoc-cong-nghe-nam-2026"
   }
  ]
 }
