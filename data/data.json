@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-23",
+ "updated": "2026-11-30",
  "countries": [
   "MY",
   "SG",
@@ -89,7 +89,7 @@
    "needs_vc": false,
    "apply_url": "https://www.microsoft.com/en-us/startups",
    "source_url": "https://learn.microsoft.com/en-us/startups/standard-benefits/getting-started-microsoft-for-startups",
-   "date_checked": "2026-11-23",
+   "date_checked": "2026-11-30",
    "verified": true,
    "featured": false,
    "status": "open"
@@ -102,11 +102,11 @@
    "countries": [
     "Global"
    ],
-   "eligibility": "Bootstrapped / self-funded, raised under US$1M (Tier 3). From 1 Dec 2026 (and for all new startups) Workers AI is not covered by credits; AI Gateway is temporarily not covered; R2 covered up to US$10,000.",
+   "eligibility": "Bootstrapped / self-funded, raised under US$1M (Tier 3); founded in last 10 years, live website, business email, first-time applicant. Workers AI not covered by credits from 1 Dec 2026 (and for all new startups); AI Gateway not covered. Per-product caps for Tier 3: R2 up to US$2,500, PlanetScale up to US$2,500.",
    "needs_vc": false,
    "apply_url": "https://www.cloudflare.com/startups/",
    "source_url": "https://www.cloudflare.com/startups/",
-   "date_checked": "2026-11-23",
+   "date_checked": "2026-11-30",
    "verified": true,
    "featured": false,
    "status": "open"
@@ -119,11 +119,11 @@
    "countries": [
     "Global"
    ],
-   "eligibility": "Needs funding from a Cloudflare-affiliated partner VC/accelerator: Tier 2 US$100k (<US$5M raised), Tier 1 US$350k (US$5M+ raised). From 1 Dec 2026 (and for all new startups) Workers AI is not covered by credits; AI Gateway is temporarily not covered; R2 covered up to US$10,000.",
+   "eligibility": "Needs funding from a Cloudflare-affiliated partner VC/accelerator: Tier 2 US$100k (<US$5M raised), Tier 1 US$350k (US$5M+ raised). Workers AI not covered by credits from 1 Dec 2026 (and for all new startups); AI Gateway not covered. Per-product caps: R2 up to US$5,000 (Tier 2) / US$10,000 (Tier 1); PlanetScale up to US$10,000 / US$50,000.",
    "needs_vc": true,
    "apply_url": "https://www.cloudflare.com/startups/",
    "source_url": "https://www.cloudflare.com/startups/",
-   "date_checked": "2026-11-23",
+   "date_checked": "2026-11-30",
    "verified": true,
    "featured": false,
    "status": "open"
@@ -157,7 +157,7 @@
    "needs_vc": false,
    "apply_url": "https://www.digitalocean.com/startups",
    "source_url": "https://www.digitalocean.com/startups",
-   "date_checked": "2026-11-23",
+   "date_checked": "2026-11-30",
    "verified": true,
    "featured": false,
    "status": "closed (next round TBA)"
@@ -204,12 +204,12 @@
    "countries": [
     "Global"
    ],
-   "eligibility": "VC-backed startups; verified Tencent Cloud account; reviewed within ~2 weeks.",
+   "eligibility": "VC-backed startups; sign up and complete identity verification on a Tencent Cloud account, then apply via form. Applications processed within two weeks; no reply in two weeks means unsuccessful. Credit/discount amounts not stated.",
    "needs_vc": true,
    "apply_url": "https://www.tencentcloud.com/campaign/startupprogram",
    "source_url": "https://www.tencentcloud.com/campaign/startupprogram",
-   "date_checked": "2026-11-04",
-   "verified": false,
+   "date_checked": "2026-11-30",
+   "verified": true,
    "featured": false,
    "status": "open"
   },
@@ -293,7 +293,7 @@
    "needs_vc": true,
    "apply_url": "https://claude.com/programs/startups",
    "source_url": "https://claude.com/programs/startups",
-   "date_checked": "2026-11-23",
+   "date_checked": "2026-11-30",
    "verified": true,
    "featured": false,
    "status": "closed (next round TBA)"
@@ -510,11 +510,11 @@
    "countries": [
     "Global"
    ],
-   "eligibility": "Partner accelerator/incubator affiliation; raised no more than US$10M.",
+   "eligibility": "VC-funded or associated with a partner accelerator/incubator; raised no more than US$10M; not an existing paid Atlassian customer. One 12-month period per startup (Jira, Confluence, Loom, Bitbucket up to 50 seats; JSM and Jira Product Discovery up to 10 creator seats).",
    "needs_vc": true,
    "apply_url": "https://www.atlassian.com/software/startups",
    "source_url": "https://www.atlassian.com/software/startups",
-   "date_checked": "2026-11-23",
+   "date_checked": "2026-11-30",
    "verified": true,
    "featured": false,
    "status": "open"
@@ -650,7 +650,7 @@
    "needs_vc": false,
    "apply_url": "https://www.cradle.com.my/cip-spark/",
    "source_url": "https://www.cradle.com.my/cip-spark/",
-   "date_checked": "2026-11-23",
+   "date_checked": "2026-11-30",
    "verified": true,
    "featured": false,
    "status": "rolling"
@@ -923,12 +923,12 @@
    "countries": [
     "Global"
    ],
-   "eligibility": "Early-stage generative AI startups; 8-week program. 2026 window (10 Jun–10 Jul) reported closed; official page not loaded.",
+   "eligibility": "AWS's program page (aws.amazon.com/startups/programs/generative-ai) now redirects to a 404 and AWS has not announced a 2026 or 2027 cohort on its own site. Last confirmed cohort: 2025 (40 startups, 8 weeks, up to US$1M credits).",
    "needs_vc": false,
    "apply_url": "https://aws.amazon.com/startups/accelerators",
    "source_url": "https://press.aboutamazon.com/aws/2025/10/aws-selects-40-promising-ai-startups-from-around-the-world-for-the-2025-generative-ai-accelerator",
-   "date_checked": "2026-11-09",
-   "verified": false,
+   "date_checked": "2026-11-30",
+   "verified": true,
    "featured": false,
    "status": "closed (next round TBA)"
   },
@@ -936,7 +936,7 @@
    "name": "Antler Singapore (SEA)",
    "provider": "Antler",
    "category": "Accelerator",
-   "value": "US$150,000 for 10% (US$100k for 10% equity after the residency + US$50k uncapped MFN SAFE), up to US$400,000 incl. next-round matching",
+   "value": "US$150,000 for 10% after the 6-week residency (US$100k for 10% + US$50k uncapped MFN SAFE); Antler says up to US$400k at inception, incl. committing 50% of the next round up to US$250k",
    "countries": [
     "MY",
     "SG",
@@ -945,11 +945,11 @@
     "PH",
     "TH"
    ],
-   "eligibility": "6-week in-person residency in Singapore (latest started 5 Oct 2026; applications taken continuously for the next one); Malaysia also has a Direct Investment Track for teams with MVP and traction.",
+   "eligibility": "6-week in-person residency in Singapore, no fee; the page still shows 5 Oct 2026 as the next residency and no later date yet. Malaysia also has a Direct Investment Track for teams with MVP and traction.",
    "needs_vc": true,
    "apply_url": "https://www.antler.co/location/singapore",
    "source_url": "https://www.antler.co/location/singapore",
-   "date_checked": "2026-11-23",
+   "date_checked": "2026-11-30",
    "verified": true,
    "featured": false,
    "status": "rolling"
@@ -971,7 +971,7 @@
    "needs_vc": true,
    "apply_url": "https://www.iterative.vc/",
    "source_url": "https://www.iterative.vc/",
-   "date_checked": "2026-11-23",
+   "date_checked": "2026-11-30",
    "verified": true,
    "featured": false,
    "status": "closed (next round TBA)"
@@ -980,7 +980,7 @@
    "name": "500 Global Southeast Asia",
    "provider": "500 Global",
    "category": "Accelerator",
-   "value": "not stated",
+   "value": "not stated (equity investment; no SEA accelerator terms published)",
    "countries": [
     "MY",
     "SG",
@@ -989,12 +989,12 @@
     "VN",
     "PH"
    ],
-   "eligibility": "500.co lists Southeast Asia programmes; no SEA terms found on homepage.",
+   "eligibility": "500 Global's SEA page lists no open Southeast Asia accelerator intake; founders pitch for investment via sea.500.co. Runs an AI Residency at the 500 Social House in Kuala Lumpur (terms not stated).",
    "needs_vc": true,
-   "apply_url": "https://500.co/",
-   "source_url": "https://500.co/",
-   "date_checked": "2026-11-04",
-   "verified": false,
+   "apply_url": "https://sea.500.co/get-in-touch/pitch-for-investment",
+   "source_url": "https://500.co/sea",
+   "date_checked": "2026-11-30",
+   "verified": true,
    "featured": false,
    "status": "open"
   },
@@ -1047,7 +1047,7 @@
    "verified": true,
    "status": "open",
    "needs_vc": false,
-   "date_checked": "2026-11-23",
+   "date_checked": "2026-11-30",
    "featured": false
   },
   {
@@ -1058,13 +1058,13 @@
    "countries": [
     "TH"
    ],
-   "eligibility": "Thai company (51%+ Thai-owned) with a shareholder who is a student or graduated within 5 years holding 30%+ and signing authority; must apply through a TED Fellow incubator. TED Fund confirms TED Youth Startup 2027 round 1 is open 16-30 Nov 2026; many TED Fellow intake deadlines were in Oct 2026, so contact a TED Fellow now.",
+   "eligibility": "Thai company (51%+ Thai-owned) with a shareholder who is a student or graduated within 5 years holding 30%+ and signing authority; must apply through a TED Fellow incubator. Round 1 (TED Youth Startup 2027) window 16-30 Nov 2026, last day 30 Nov. TED Fund says round 2 runs 15-29 Mar 2027 (per Prachachat, 13 Nov 2026).",
    "apply_url": "https://swpark.or.th/ted-youth-startup",
    "source_url": "https://tedfund.mhesi.go.th/news/media/e7dr0getpdw8zzitbe23d7pc",
    "verified": true,
    "status": "open",
    "needs_vc": false,
-   "date_checked": "2026-11-23",
+   "date_checked": "2026-11-30",
    "featured": false
   },
   {
@@ -1075,18 +1075,18 @@
    "countries": [
     "VN"
    ],
-   "eligibility": "Companies with an innovative startup project built on digital technology, carried out in Ho Chi Minh City (Resolution 23/2026/NQ-HĐND). Not for projects already supported under Resolution 20/2023. Deadline 17:00, 30 Nov 2026.",
+   "eligibility": "Companies with an innovative startup project built on digital technology, carried out in Ho Chi Minh City (Resolution 23/2026/NQ-HĐND). Not for projects already supported under Resolution 20/2023. Deadline 17:00 (Vietnam time), 30 Nov 2026, the last day.",
    "apply_url": "https://hcmfosti.vn/thong-bao/04-chuong-trinh-ho-tro-khoi-nghiep-sang-tao-va-nang-cao-nang-luc-khoa-hoc-cong-nghe-nam-2026",
    "source_url": "https://hcmfosti.vn/thong-bao/04-chuong-trinh-ho-tro-khoi-nghiep-sang-tao-va-nang-cao-nang-luc-khoa-hoc-cong-nghe-nam-2026",
    "verified": true,
    "status": "open",
    "needs_vc": false,
-   "date_checked": "2026-11-23",
+   "date_checked": "2026-11-30",
    "featured": false
   },
   {
    "needs_vc": false,
-   "date_checked": "2026-11-23",
+   "date_checked": "2026-11-30",
    "verified": true,
    "featured": false,
    "status": "rolling",
@@ -1120,7 +1120,7 @@
   },
   {
    "needs_vc": false,
-   "date_checked": "2026-11-23",
+   "date_checked": "2026-11-30",
    "verified": true,
    "featured": false,
    "status": "open",
@@ -1141,7 +1141,7 @@
   },
   {
    "needs_vc": false,
-   "date_checked": "2026-11-23",
+   "date_checked": "2026-11-30",
    "verified": true,
    "featured": false,
    "status": "open",
@@ -1210,7 +1210,7 @@
   },
   {
    "featured": false,
-   "date_checked": "2026-11-23",
+   "date_checked": "2026-11-30",
    "name": "Youth AI4SDGs Impact Challenge (UNDP x Tencent Charity Foundation)",
    "provider": "UNDP / Tencent Charity Foundation",
    "category": "Grant",
@@ -1231,7 +1231,7 @@
   },
   {
    "featured": false,
-   "date_checked": "2026-11-23",
+   "date_checked": "2026-11-30",
    "name": "Circulab Accelerator Cohort 2 (Mindanao)",
    "provider": "Upgrade Innolab (EU-Philippines Green Economy Programme)",
    "category": "Grant",
@@ -1248,7 +1248,7 @@
   },
   {
    "featured": false,
-   "date_checked": "2026-11-23",
+   "date_checked": "2026-11-30",
    "name": "DICT Startup Grant Fund (revised 2026)",
    "provider": "Philippines DICT",
    "category": "Grant",
@@ -1256,12 +1256,80 @@
    "countries": [
     "PH"
    ],
-   "eligibility": "Track A open to individual Filipino founders and unregistered teams (must register if selected); Tracks B and C need DTI/SEC registration plus Startup Philippines registration. DICT said applications open 23 Nov 2026 (Department Circular RMDC-001, s. 2026). No application portal or closing date published yet; official DICT call page not confirmed, details from news reports.",
+   "eligibility": "Philippine nationals only (corporations 60%+ Filipino-owned; sole props/partnerships 100%). Track A (6 months, up to PHP 500k) open to individuals and unregistered teams who must register with DTI/SEC and Startup Philippines if selected; Tracks B and C (18 months) need DTI/SEC and Startup Philippines registration before applying. Application window 23 Nov 2026 to 4 Jan 2027; rolling review, scheduled review window 8 Jan-4 Feb 2027. Amounts may be lower than ceilings. Dates from DICT IIDB Region 6's official post and Tech Pilipinas; DICT's own site did not load for us.",
    "needs_vc": false,
-   "apply_url": "https://techpilipinas.com/dict-unregistered-founders-apply-startup-grants/",
-   "source_url": "https://tribune.net.ph/2026/11/17/govt-opens-p15-m-grants-to-unregistered-startups",
+   "apply_url": "https://forms.gle/U6jP5rvN2s8ChyCKA",
+   "source_url": "https://techpilipinas.com/dict-opens-startup-grant-fund-applications/",
    "verified": false,
    "status": "open"
+  },
+  {
+   "featured": false,
+   "date_checked": "2026-11-30",
+   "name": "NIA Mandatory Innovation Business Platform, Round 1 FY2027",
+   "provider": "Thailand National Innovation Agency (NIA)",
+   "category": "Grant",
+   "value": "Thematic Innovation: up to THB 5M (max 75%, up to 3 yrs); MIND consultants: up to THB 1M (50%); Standard Testing: up to THB 1.5M (50%); Market Expansion: up to THB 2M (100% with government customers, 50% private); Zero Loan Interest: up to THB 5M of interest",
+   "countries": [
+    "TH"
+   ],
+   "eligibility": "Registered Thai juristic person, 51%+ Thai-owned, owns or licenses the core technology, clear business model and plan, company or directors with 3+ years in the target industry. Seven target sectors incl. AI/robotics/immersive/IoT (ARI Tech), clean energy, circular/low-carbon, food and herbal. Applications 16 Oct-15 Dec 2026 via mis.nia.or.th.",
+   "needs_vc": false,
+   "apply_url": "https://mis.nia.or.th/",
+   "source_url": "https://fininno.nia.or.th/manage_news_event/mandatory70r1/",
+   "verified": true,
+   "status": "open"
+  },
+  {
+   "featured": false,
+   "date_checked": "2026-11-30",
+   "name": "TED Market Scaling Up 2027 (Thailand)",
+   "provider": "Thailand government (TED Fund)",
+   "category": "Grant",
+   "value": "not stated for the 2027 round (TED Fund's site describes the programme as up to THB 2M)",
+   "countries": [
+    "TH"
+   ],
+   "eligibility": "Thai tech/innovation SMEs and startups with a product already on the market and revenue, wanting to expand into new markets in Thailand or abroad. Application window 23 Nov-11 Dec 2026 as announced by TED Fund (reported by Prachachat, 13 Nov 2026); official call page not loaded.",
+   "needs_vc": false,
+   "apply_url": "https://tedfund.mhesi.go.th/",
+   "source_url": "https://www.prachachat.net/education/news-2096008",
+   "verified": false,
+   "status": "open"
+  },
+  {
+   "featured": false,
+   "date_checked": "2026-11-30",
+   "name": "Parallel for Startups",
+   "provider": "Parallel Web Systems",
+   "category": "AI",
+   "value": "US$250 API credits for direct applicants; partner programmes (YC, a16z speedrun, Neo, EF, Founders Inc, Null Fellows) set their own amount",
+   "countries": [
+    "Global"
+   ],
+   "eligibility": "Early-stage teams building AI products on live web data; needs a Parallel account and org ID. One programme offer per company. Credits expire 6 months after issue (Founders Inc credits don't). Launched Nov 2026.",
+   "needs_vc": false,
+   "apply_url": "https://parallel.ai/startups",
+   "source_url": "https://parallel.ai/blog/parallel-for-startups",
+   "verified": true,
+   "status": "rolling"
+  },
+  {
+   "featured": false,
+   "date_checked": "2026-11-30",
+   "name": "Keenable AI Startups Program",
+   "provider": "Keenable",
+   "category": "AI",
+   "value": "US$5,000 one-time Keenable credits, valid 6 months (all products incl. Web Search API)",
+   "countries": [
+    "Global"
+   ],
+   "eligibility": "Accel and Conviction portfolio startups, plus other AI teams 'building something cool' and friends of Keenable (selection at Keenable's discretion). One short form: what you're building, website, latest funding round. Opened 6 Nov 2026.",
+   "needs_vc": false,
+   "apply_url": "https://keenable.ai/blog/ai-startups-program",
+   "source_url": "https://keenable.ai/blog/ai-startups-program",
+   "verified": true,
+   "status": "rolling"
   }
  ]
 }
