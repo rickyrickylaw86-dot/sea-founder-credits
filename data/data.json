@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-07",
  "countries": [
   "MY",
   "SG",
@@ -106,7 +106,7 @@
    "needs_vc": false,
    "apply_url": "https://www.cloudflare.com/startups/",
    "source_url": "https://www.cloudflare.com/startups/",
-   "date_checked": "2026-11-30",
+   "date_checked": "2026-12-07",
    "verified": true,
    "featured": false,
    "status": "open"
@@ -123,7 +123,7 @@
    "needs_vc": true,
    "apply_url": "https://www.cloudflare.com/startups/",
    "source_url": "https://www.cloudflare.com/startups/",
-   "date_checked": "2026-11-30",
+   "date_checked": "2026-12-07",
    "verified": true,
    "featured": false,
    "status": "open"
@@ -157,7 +157,7 @@
    "needs_vc": false,
    "apply_url": "https://www.digitalocean.com/startups",
    "source_url": "https://www.digitalocean.com/startups",
-   "date_checked": "2026-11-30",
+   "date_checked": "2026-12-07",
    "verified": true,
    "featured": false,
    "status": "closed (next round TBA)"
@@ -217,15 +217,15 @@
    "name": "MongoDB for Startups",
    "provider": "MongoDB",
    "category": "Cloud",
-   "value": "Atlas credits + Voyage AI tokens (amount not stated; Inspire tier for bootstrapped, Grow for funded)",
+   "value": "Up to US$15,000 MongoDB Atlas credits (amount depends on stage) + Voyage AI tokens",
    "countries": [
     "Global"
    ],
-   "eligibility": "<7 years old, Series A or earlier, single software product (agencies excluded), new to program, active website + LinkedIn.",
+   "eligibility": "7 years old or younger, Series B or earlier, building a single software product (agencies/dev shops not eligible), active company website and LinkedIn. Tiers: Inspire (bootstrapped), Grow (early-funded), Scale. Past members can request top-ups case by case.",
    "needs_vc": false,
    "apply_url": "https://www.mongodb.com/solutions/startups",
    "source_url": "https://www.mongodb.com/solutions/startups",
-   "date_checked": "2026-11-23",
+   "date_checked": "2026-12-07",
    "verified": true,
    "featured": false,
    "status": "open"
@@ -242,7 +242,7 @@
    "needs_vc": true,
    "apply_url": "https://vercel.com/startups",
    "source_url": "https://vercel.com/startups",
-   "date_checked": "2026-11-23",
+   "date_checked": "2026-12-07",
    "verified": true,
    "featured": false,
    "status": "open"
@@ -276,7 +276,7 @@
    "needs_vc": false,
    "apply_url": "https://elevenlabs.io/startup-grants",
    "source_url": "https://elevenlabs.io/startup-grants",
-   "date_checked": "2026-11-23",
+   "date_checked": "2026-12-07",
    "verified": true,
    "featured": false,
    "status": "open"
@@ -293,7 +293,7 @@
    "needs_vc": true,
    "apply_url": "https://claude.com/programs/startups",
    "source_url": "https://claude.com/programs/startups",
-   "date_checked": "2026-11-30",
+   "date_checked": "2026-12-07",
    "verified": true,
    "featured": false,
    "status": "closed (next round TBA)"
@@ -684,7 +684,7 @@
    "needs_vc": false,
    "apply_url": "https://www.mdec.my/grants/dcg",
    "source_url": "https://www.mdec.my/grants/dcg",
-   "date_checked": "2026-11-23",
+   "date_checked": "2026-12-07",
    "verified": true,
    "featured": false,
    "status": "closed (next round TBA)"
@@ -910,7 +910,7 @@
    "needs_vc": false,
    "apply_url": "https://startup.google.com/programs/accelerator/southeast-asia/",
    "source_url": "https://startup.google.com/programs/accelerator/southeast-asia/",
-   "date_checked": "2026-11-23",
+   "date_checked": "2026-12-07",
    "verified": true,
    "featured": false,
    "status": "closed (next round TBA)"
@@ -949,7 +949,7 @@
    "needs_vc": true,
    "apply_url": "https://www.antler.co/location/singapore",
    "source_url": "https://www.antler.co/location/singapore",
-   "date_checked": "2026-11-30",
+   "date_checked": "2026-12-07",
    "verified": true,
    "featured": false,
    "status": "rolling"
@@ -1036,18 +1036,18 @@
    "name": "Riverpreneur Challenge (Mekong River Commission)",
    "provider": "Mekong River Commission",
    "category": "Grant",
-   "value": "USD 6,000 pilot seed funding for each of 4 winners (USD 24,000 total pool); top 15 get training and mentoring",
+   "value": "USD 6,000 pilot seed funding for each of 4 winners (USD 24,000 total pool); top 15 get online training and mentoring; top 8 pitch in Bangkok with travel covered",
    "countries": [
     "TH",
     "VN"
    ],
-   "eligibility": "Lead applicant aged 18-35, citizen of Thailand, Vietnam, Cambodia or Laos, founder/co-founder of an early-stage venture beyond idea stage (prototype or early revenue) tackling Mekong water, food or circular-economy issues. Deadline 4 Dec 2026; final pitch 3 Apr 2027 in Bangkok.",
+   "eligibility": "Lead applicant aged 18-35, citizen of Thailand, Vietnam, Cambodia or Laos, founder/co-founder of an early-stage venture beyond idea stage (prototype, MVP, customer test or early revenue) tackling Mekong water/climate, food/livelihood or circular-economy issues. Submit a 500-word proposal + 60-second English video. Deadline extended to 21 Dec 2026 (was 4 Dec); top 15 announced 13 Jan 2027; final pitch 3 Apr 2027 in Bangkok.",
    "apply_url": "https://riverpreneur.mrcmekong.org/",
    "source_url": "https://riverpreneur.mrcmekong.org/",
    "verified": true,
    "status": "open",
    "needs_vc": false,
-   "date_checked": "2026-11-30",
+   "date_checked": "2026-12-07",
    "featured": false
   },
   {
@@ -1058,13 +1058,13 @@
    "countries": [
     "TH"
    ],
-   "eligibility": "Thai company (51%+ Thai-owned) with a shareholder who is a student or graduated within 5 years holding 30%+ and signing authority; must apply through a TED Fellow incubator. Round 1 (TED Youth Startup 2027) window 16-30 Nov 2026, last day 30 Nov. TED Fund says round 2 runs 15-29 Mar 2027 (per Prachachat, 13 Nov 2026).",
+   "eligibility": "Thai company (51%+ Thai-owned) with a shareholder who is a student or graduated within 5 years holding 30%+ and signing authority; must apply through a TED Fellow incubator. Round 1 (TED Youth Startup 2027) closed 30 Nov 2026. TED Fund says round 2 runs 15-29 Mar 2027 (per Prachachat, 13 Nov 2026).",
    "apply_url": "https://swpark.or.th/ted-youth-startup",
    "source_url": "https://tedfund.mhesi.go.th/news/media/e7dr0getpdw8zzitbe23d7pc",
    "verified": true,
-   "status": "open",
+   "status": "closed (round 2: 15-29 Mar 2027)",
    "needs_vc": false,
-   "date_checked": "2026-11-30",
+   "date_checked": "2026-12-07",
    "featured": false
   },
   {
@@ -1075,13 +1075,13 @@
    "countries": [
     "VN"
    ],
-   "eligibility": "Companies with an innovative startup project built on digital technology, carried out in Ho Chi Minh City (Resolution 23/2026/NQ-HĐND). Not for projects already supported under Resolution 20/2023. Deadline 17:00 (Vietnam time), 30 Nov 2026, the last day.",
+   "eligibility": "Companies with an innovative startup project built on digital technology, carried out in Ho Chi Minh City (Resolution 23/2026/NQ-HĐND). Not for projects already supported under Resolution 20/2023. The 2026 call closed 17:00 (Vietnam time), 30 Nov 2026.",
    "apply_url": "https://hcmfosti.vn/thong-bao/04-chuong-trinh-ho-tro-khoi-nghiep-sang-tao-va-nang-cao-nang-luc-khoa-hoc-cong-nghe-nam-2026",
    "source_url": "https://hcmfosti.vn/thong-bao/04-chuong-trinh-ho-tro-khoi-nghiep-sang-tao-va-nang-cao-nang-luc-khoa-hoc-cong-nghe-nam-2026",
    "verified": true,
-   "status": "open",
+   "status": "closed (next round TBA)",
    "needs_vc": false,
-   "date_checked": "2026-11-30",
+   "date_checked": "2026-12-07",
    "featured": false
   },
   {
@@ -1120,7 +1120,7 @@
   },
   {
    "needs_vc": false,
-   "date_checked": "2026-11-30",
+   "date_checked": "2026-12-07",
    "verified": true,
    "featured": false,
    "status": "open",
@@ -1210,7 +1210,7 @@
   },
   {
    "featured": false,
-   "date_checked": "2026-11-30",
+   "date_checked": "2026-12-07",
    "name": "Youth AI4SDGs Impact Challenge (UNDP x Tencent Charity Foundation)",
    "provider": "UNDP / Tencent Charity Foundation",
    "category": "Grant",
@@ -1231,7 +1231,7 @@
   },
   {
    "featured": false,
-   "date_checked": "2026-11-30",
+   "date_checked": "2026-12-07",
    "name": "Circulab Accelerator Cohort 2 (Mindanao)",
    "provider": "Upgrade Innolab (EU-Philippines Green Economy Programme)",
    "category": "Grant",
@@ -1248,7 +1248,7 @@
   },
   {
    "featured": false,
-   "date_checked": "2026-11-30",
+   "date_checked": "2026-12-07",
    "name": "DICT Startup Grant Fund (revised 2026)",
    "provider": "Philippines DICT",
    "category": "Grant",
@@ -1256,16 +1256,16 @@
    "countries": [
     "PH"
    ],
-   "eligibility": "Philippine nationals only (corporations 60%+ Filipino-owned; sole props/partnerships 100%). Track A (6 months, up to PHP 500k) open to individuals and unregistered teams who must register with DTI/SEC and Startup Philippines if selected; Tracks B and C (18 months) need DTI/SEC and Startup Philippines registration before applying. Application window 23 Nov 2026 to 4 Jan 2027; rolling review, scheduled review window 8 Jan-4 Feb 2027. Amounts may be lower than ceilings. Dates from DICT IIDB Region 6's official post and Tech Pilipinas; DICT's own site did not load for us.",
+   "eligibility": "Philippine nationals only (corporations 60%+ Filipino-owned; sole props/partnerships 100%). Track A (6 months, up to PHP 500k) open to individuals and unregistered teams who must register with DTI/SEC and Startup Philippines if selected; Tracks B and C (18 months) need DTI/SEC and Startup Philippines registration before applying. Application window 23 Nov 2026 to 4 Jan 2027; rolling review, scheduled review window 8 Jan-4 Feb 2027. Amounts may be lower than ceilings. Dates confirmed by DICT's and DICT IIDB's official LinkedIn announcements (23 Nov 2026); dict.gov.ph blocks our fetches.",
    "needs_vc": false,
    "apply_url": "https://forms.gle/U6jP5rvN2s8ChyCKA",
-   "source_url": "https://techpilipinas.com/dict-opens-startup-grant-fund-applications/",
-   "verified": false,
+   "source_url": "https://www.linkedin.com/posts/dict-iidb_startupgrantfund-startupfunding-founders-activity-7530557946523656192-9iPj",
+   "verified": true,
    "status": "open"
   },
   {
    "featured": false,
-   "date_checked": "2026-11-30",
+   "date_checked": "2026-12-07",
    "name": "NIA Mandatory Innovation Business Platform, Round 1 FY2027",
    "provider": "Thailand National Innovation Agency (NIA)",
    "category": "Grant",
@@ -1282,15 +1282,15 @@
   },
   {
    "featured": false,
-   "date_checked": "2026-11-30",
+   "date_checked": "2026-12-07",
    "name": "TED Market Scaling Up 2027 (Thailand)",
    "provider": "Thailand government (TED Fund)",
    "category": "Grant",
-   "value": "not stated for the 2027 round (TED Fund's site describes the programme as up to THB 2M)",
+   "value": "not stated for the 2027 round (previous rounds: up to THB 2,000,000, max 90% of project cost, up to 24 months, per TED Fund)",
    "countries": [
     "TH"
    ],
-   "eligibility": "Thai tech/innovation SMEs and startups with a product already on the market and revenue, wanting to expand into new markets in Thailand or abroad. Application window 23 Nov-11 Dec 2026 as announced by TED Fund (reported by Prachachat, 13 Nov 2026); official call page not loaded.",
+   "eligibility": "Thai-registered tech/innovation SMEs and startups with a product already on the market and sales (previous rounds required TRL 9), wanting to expand into new markets in Thailand or abroad. Application window 23 Nov-11 Dec 2026 as announced by TED Fund (reported by Prachachat, 13 Nov 2026); official 2027 call page not loaded.",
    "needs_vc": false,
    "apply_url": "https://tedfund.mhesi.go.th/",
    "source_url": "https://www.prachachat.net/education/news-2096008",
@@ -1329,6 +1329,75 @@
    "apply_url": "https://keenable.ai/blog/ai-startups-program",
    "source_url": "https://keenable.ai/blog/ai-startups-program",
    "verified": true,
+   "status": "rolling"
+  },
+  {
+   "name": "Qualcomm Vietnam Innovation Challenge 2027 (QVIC)",
+   "provider": "Qualcomm",
+   "category": "Accelerator",
+   "value": "Top 30: patent filing support up to US$2,500 per patent; Top 15: US$5,000 grant; Top 5: US$15,000 performance grant each (equity-free)",
+   "countries": [
+    "VN"
+   ],
+   "eligibility": "Vietnamese companies and individual entrepreneurs with products/ideas in 5G, cellular IoT, machine learning, smart cities, multimedia or non-cellular IoT, using Qualcomm mobile technologies; one submission per company; 6+ months of operations preferred but new companies considered. Applications in English, open until end of December 2026; shortlist Jan-Feb 2027; incubation Mar-Aug 2027.",
+   "needs_vc": false,
+   "apply_url": "https://qvic.vn/apply/",
+   "source_url": "https://qvic.vn/",
+   "date_checked": "2026-12-07",
+   "verified": true,
+   "featured": false,
+   "status": "open"
+  },
+  {
+   "name": "ClimaFii Southeast Asia (Shell Foundation / Accion / Villgro Philippines)",
+   "provider": "Villgro Philippines (ClimaFii Alliance)",
+   "category": "Grant",
+   "value": "US$20,000 non-dilutive grant per selected enterprise (up to 10); up to 6 can access zero- to low-interest loans up to US$50,000",
+   "countries": [
+    "PH",
+    "ID"
+   ],
+   "eligibility": "SMEs legally registered and operating in the Philippines or Indonesia with existing customers and revenue, serving microentrepreneurs in agriculture/fisheries, clean energy/e-mobility or waste/circular economy, and ready to pilot a financing product for end-users. Women- and minority-led encouraged. No fee. Deadline 5 Jan 2027, 11:59 PM GMT+8; Phase 1 Feb-Jun 2027.",
+   "needs_vc": false,
+   "apply_url": "https://villgrophilippines.org/climafii-alliance/",
+   "source_url": "https://villgrophilippines.org/climafii-alliance/",
+   "date_checked": "2026-12-07",
+   "verified": true,
+   "featured": false,
+   "status": "open"
+  },
+  {
+   "name": "Nimble for Startups",
+   "provider": "Nimble",
+   "category": "AI",
+   "value": "Up to US$20,000 usage credits in 3 stages: US$2,500 on approval, +US$7,500 once first workflow is live, +up to US$10,000 against an approved scale plan",
+   "countries": [
+    "Global"
+   ],
+   "eligibility": "AI teams building on Nimble's web search/extract/agent APIs; reviewed for fit. Includes technical kickoff, private Slack support and quarterly PM 1:1.",
+   "needs_vc": false,
+   "apply_url": "https://www.nimbleway.com/startups",
+   "source_url": "https://www.nimbleway.com/startups",
+   "date_checked": "2026-12-07",
+   "verified": true,
+   "featured": false,
+   "status": "rolling"
+  },
+  {
+   "name": "Firecrawl for Startups",
+   "provider": "Firecrawl",
+   "category": "AI",
+   "value": "2x your annual plan's monthly credits for 12 months (extra credits capped at US$2.5k/month, US$30k/year) + Slack Connect channel",
+   "countries": [
+    "Global"
+   ],
+   "eligibility": "Under US$10M raised, fewer than 50 people, founded less than 5 years ago. Annual plans only (existing customers included). YC companies use the separate YC deal.",
+   "needs_vc": false,
+   "apply_url": "https://www.firecrawl.dev/startups",
+   "source_url": "https://www.firecrawl.dev/startups",
+   "date_checked": "2026-12-07",
+   "verified": true,
+   "featured": false,
    "status": "rolling"
   }
  ]
